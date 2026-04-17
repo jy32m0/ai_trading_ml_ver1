@@ -1,0 +1,33 @@
+ML trading system
+
+ai_trading_ml_ver1/
+├── train_model.py
+├── run_backtest.py
+├── requirements.txt
+├── ml/
+│   ├── features.py
+│   ├── labels.py
+│   ├── train.py
+│   └── predict.py
+├── trading/
+│   └── simulator.py
+└── backtesting/
+    ├── backtest.py
+    ├── metrics.py
+    └── plot.py
+
+to run: Ticker @ train_model & run_backtest
+pip install -r requirements.txt
+python train_model.py
+python run_backtest.py
+
+
+features:
+✔ Feature engineering pipeline
+✔ Label generation system
+✔ ML model training
+✔ Prediction engine
+✔ Backtesting framework
+✔ Risk management
+✔ Performance metrics
+✔ Visualization
